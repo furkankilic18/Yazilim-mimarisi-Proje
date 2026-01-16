@@ -1,0 +1,17 @@
+C:\Users\furka\OneDrive\Masaüstü\Kutuphane Yonetim Sistemi\BLL\bin\Debug\net10.0\BLL.deps.json
+C:\Users\furka\OneDrive\Masaüstü\Kutuphane Yonetim Sistemi\BLL\bin\Debug\net10.0\BLL.dll
+C:\Users\furka\OneDrive\Masaüstü\Kutuphane Yonetim Sistemi\BLL\bin\Debug\net10.0\BLL.pdb
+C:\Users\furka\OneDrive\Masaüstü\Kutuphane Yonetim Sistemi\BLL\bin\Debug\net10.0\DAL.dll
+C:\Users\furka\OneDrive\Masaüstü\Kutuphane Yonetim Sistemi\BLL\bin\Debug\net10.0\Model.dll
+C:\Users\furka\OneDrive\Masaüstü\Kutuphane Yonetim Sistemi\BLL\bin\Debug\net10.0\DAL.pdb
+C:\Users\furka\OneDrive\Masaüstü\Kutuphane Yonetim Sistemi\BLL\bin\Debug\net10.0\Model.pdb
+C:\Users\furka\OneDrive\Masaüstü\Kutuphane Yonetim Sistemi\BLL\obj\Debug\net10.0\BLL.csproj.AssemblyReference.cache
+C:\Users\furka\OneDrive\Masaüstü\Kutuphane Yonetim Sistemi\BLL\obj\Debug\net10.0\BLL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\furka\OneDrive\Masaüstü\Kutuphane Yonetim Sistemi\BLL\obj\Debug\net10.0\BLL.AssemblyInfoInputs.cache
+C:\Users\furka\OneDrive\Masaüstü\Kutuphane Yonetim Sistemi\BLL\obj\Debug\net10.0\BLL.AssemblyInfo.cs
+C:\Users\furka\OneDrive\Masaüstü\Kutuphane Yonetim Sistemi\BLL\obj\Debug\net10.0\BLL.csproj.CoreCompileInputs.cache
+C:\Users\furka\OneDrive\Masaüstü\Kutuphane Yonetim Sistemi\BLL\obj\Debug\net10.0\BLL.csproj.Up2Date
+C:\Users\furka\OneDrive\Masaüstü\Kutuphane Yonetim Sistemi\BLL\obj\Debug\net10.0\BLL.dll
+C:\Users\furka\OneDrive\Masaüstü\Kutuphane Yonetim Sistemi\BLL\obj\Debug\net10.0\refint\BLL.dll
+C:\Users\furka\OneDrive\Masaüstü\Kutuphane Yonetim Sistemi\BLL\obj\Debug\net10.0\BLL.pdb
+C:\Users\furka\OneDrive\Masaüstü\Kutuphane Yonetim Sistemi\BLL\obj\Debug\net10.0\ref\BLL.dll
